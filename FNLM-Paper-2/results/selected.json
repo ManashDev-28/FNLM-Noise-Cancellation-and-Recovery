@@ -1,0 +1,4 @@
+{
+  "method": "raw_fit",
+  "criterion": "mean of condition median product SNR"
+}

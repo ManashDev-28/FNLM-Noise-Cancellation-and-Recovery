@@ -1,0 +1,9 @@
+scenario,trials,accepted,released_correct,released_wrong,calibrated_threshold
+both_absent,96,0,0,0,0.007304329471091081
+center_half,96,96,96,0,0.007304329471091081
+complete_loss,96,0,0,0,0.007304329471091081
+intact,96,96,96,0,0.007304329471091081
+ninety_percent_loss,96,92,91,1,0.007304329471091081
+one_input_absent,96,3,0,3,0.007304329471091081
+random_half,96,96,96,0,0.007304329471091081
+replacement,96,96,0,96,0.007304329471091081

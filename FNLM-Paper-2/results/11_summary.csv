@@ -1,0 +1,7 @@
+condition,n,reported,both_within_2hz,median_snr
+backup_gain_change,96,96,96,6.02528089942397
+backup_replaced,96,96,2,-3.0557076454786367
+calibrated_backup,96,96,96,23.42613942746845
+common_erasure,96,0,0,0.0
+primary_only_erased,96,0,0,0.0
+uncorrected_backup_delay,96,96,96,3.3488321980971962
