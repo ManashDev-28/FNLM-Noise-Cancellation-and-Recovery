@@ -1,8 +1,8 @@
 # FNLM noise cancellation and frequency recovery
 
-**Research Paper 2 • Manash Dev • Author review draft**
+**Research Paper 2 •
+Author: Manash Dev •**
 
-[Read the manuscript](paper/FNLM_Noise_Cancellation_and_Recovery.pdf) · [Edit in Word](paper/FNLM_Noise_Cancellation_and_Recovery.docx) · [Experiment code](experiments/) · [Numerical results](results/)
 
 Paper 1, Experiment 34 added noise to two waveforms, multiplied them, and read the amplitude at their sum frequency. This repository retains that neuron and its learned gain exactly. “FNLM” is the project author's requested model label. The implementation corresponds to the input-dependent nonlinear waveform model in Paper 1 Experiments 32–34. This edition supersedes the earlier Paper 2 package focused on general frequency sensing.
 
